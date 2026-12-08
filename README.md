@@ -1,6 +1,6 @@
 # CNN-Cats-vs-Dogs
 
-Convolutional Neural Network (CNN) for binary image classification (cats vs dogs), built with TensorFlow/Keras. Trained on 10,000 images, achieving 83.1% test accuracy.
+Convolutional Neural Network (CNN) for binary image classification (cats vs dogs), built with TensorFlow/Keras. Uses 10,000 images (90/10 train/test split), achieving 83.1% test accuracy.
 
 **Author:** Jakub Wojciechowski  
 **Course:** Introduction to Python and Machine Learning, Kozminski University
